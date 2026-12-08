@@ -20,7 +20,7 @@ except ImportError:
 # 配置区域
 # ==============================================================================
 RENEW_URLS = [
-    "https://host2play.gratis/server/renew?i=fba96787-8436-4b8c-89f4-4139064c1c0c",  
+    "https://host2play.gratis/server/renew?i=387fb08b-ce5c-4378-bab3-35c00be3379b",  
 ]
 
 MAX_CAPTCHA = 3
